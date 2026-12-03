@@ -3,7 +3,7 @@ module tests
 go 1.27
 
 require (
-	github.com/mocktools/go-smtp-mock/v2 v2.5.1
+	github.com/mocktools/go-smtp-mock/v2 v2.5.4
 	github.com/testcontainers/testcontainers-go v0.38.0
 	github.com/wneessen/go-mail v0.8.2
 	pkg.termer.net/streamfleet v1.0.0
