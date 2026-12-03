@@ -2,9 +2,10 @@ package main
 
 import (
 	"context"
-	"github.com/termermc/streamfleet"
-	sfm "github.com/termermc/streamfleet-mail"
+
 	"github.com/wneessen/go-mail"
+	"pkg.termer.net/streamfleet"
+	sfm "pkg.termer.net/streamfleet-mail"
 )
 
 func main() {

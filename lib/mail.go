@@ -1,12 +1,12 @@
-package streamfleet_mail
+package streamfleet
 
 import (
 	"bytes"
 	"context"
 	"fmt"
 
-	"github.com/termermc/streamfleet"
 	"github.com/wneessen/go-mail"
+	"pkg.termer.net/streamfleet"
 )
 
 // QueueKeyPrefix is the prefix used for the underlying Streamfleet queues used for email queues.

@@ -31,18 +31,18 @@ Note that workers and clients may exist on the same process; they do not need to
 If the underlying Redis server is unavailable, the clients will wait until it comes back online.
 Emails submitted to the client stay queued in-memory until Redis is available.
 
-To read more about how the underlying queue works, see [Streamfleet](https://github.com/termermc/streamfleet)'s documentation.
+To read more about how the underlying queue works, see [Streamfleet](https://pkg.termer.net/streamfleet)'s documentation.
 
 ## Use It
 
 To use the library, it is recommended to add it and [go-mail](https://github.com/wneessen/go-mail) to your project:
 
 ```bash
-go get https://github.com/termermc/streamfleet-mail
+go get https://pkg.termer.net/streamfleet-mail
 go get https://github.com/wneessen/go-mail
 ```
 
-To see some examples, visit the [examples](./examples) directory.
+To see some examples, visit the [examples](example) directory.
 
 ### Simple Example
 
@@ -51,8 +51,8 @@ package main
 
 import (
    "context"
-   "github.com/termermc/streamfleet"
-   sfm "github.com/termermc/streamfleet-mail"
+   "pkg.termer.net/streamfleet"
+   sfm "pkg.termer.net/streamfleet-mail"
    "github.com/wneessen/go-mail"
 )
 

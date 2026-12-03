@@ -1,4 +1,4 @@
-package tests
+package test
 
 import (
 	"context"
@@ -9,12 +9,12 @@ import (
 	"time"
 
 	smtpmock "github.com/mocktools/go-smtp-mock/v2"
-	sfm "github.com/termermc/streamfleet-mail"
-	"github.com/wneessen/go-mail"
-
-	"github.com/termermc/streamfleet"
 	"github.com/testcontainers/testcontainers-go"
+	"github.com/wneessen/go-mail"
+	sfm "pkg.termer.net/streamfleet-mail"
+
 	"github.com/testcontainers/testcontainers-go/wait"
+	"pkg.termer.net/streamfleet"
 )
 
 const TestQueue1 = "test-queue-1"
